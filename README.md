@@ -367,6 +367,7 @@ Deep-dive documentation and community guides for specific model families.
 
 ## Blogs and Newsletters
 
+- [AI Weekly](https://aiweekly.co/) - Tracks models, agents, research, and policy using signals from what AI experts read and share.
 - [The Batch (DeepLearning.AI)](https://www.deeplearning.ai/the-batch/) - Weekly newsletter by Andrew Ng covering the latest in AI research and applications including LLM development.
 - [Lil'Log (Lilian Weng)](https://lilianweng.github.io) - Deep technical posts on LLM internals, prompting, RLHF, and agent architectures from an OpenAI researcher.
 - [Ahead of AI (Sebastian Raschka)](https://magazine.sebastianraschka.com) - Research-heavy newsletter covering LLM papers, prompt techniques, and fine-tuning developments.
