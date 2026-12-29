@@ -252,6 +252,7 @@ Methods and datasets for measuring prompt and model quality.
 
 ### Testing and Evaluation
 
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare aligned measurements across n8n mission runs, with missing counts preserved as unknown.
 - [PromptFoo](https://github.com/promptfoo/promptfoo) - Test framework for running assertions against LLM outputs with support for red teaming and model comparisons.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Pytest-like framework for unit testing LLM outputs with metrics for hallucination, bias, and answer relevance.
 - [Evals (OpenAI)](https://github.com/openai/evals) - Evaluation framework and registry for testing models against custom task definitions.
